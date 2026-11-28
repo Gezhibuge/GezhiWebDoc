@@ -1,0 +1,137 @@
+/* ================= 纸张色浅色主题（仅 html.light 生效，深色主题不受影响） ================= */
+html.light {
+  --tint-1: 240 236 228;
+  --contrast-tint-1: 29 29 29;
+  --tint-2: 235 230 220;
+  --contrast-tint-2: 29 29 29;
+  --tint-3: 228 222 211;
+  --contrast-tint-3: 29 29 29;
+  --tint-4: 220 213 201;
+  --contrast-tint-4: 29 29 29;
+  --tint-5: 211 203 190;
+  --contrast-tint-5: 29 29 29;
+  --tint-6: 199 190 175;
+  --contrast-tint-6: 29 29 29;
+  --tint-7: 182 172 155;
+  --contrast-tint-7: 29 29 29;
+  --tint-8: 160 150 133;
+  --contrast-tint-8: 29 29 29;
+  --tint-9: 138 126 105;
+  --contrast-tint-9: 255 255 255;
+  --tint-10: 122 110 90;
+  --contrast-tint-10: 255 255 255;
+  --tint-11: 104 93 76;
+  --contrast-tint-11: 255 255 255;
+  --tint-12: 44 38 30;
+  --contrast-tint-12: 255 255 255;
+  --tint-original: 138 126 105;
+  --contrast-tint-original: 255 255 255;
+  --secondary-1: 240 236 228;
+  --contrast-secondary-1: 29 29 29;
+  --secondary-2: 235 230 220;
+  --contrast-secondary-2: 29 29 29;
+  --secondary-3: 228 222 211;
+  --contrast-secondary-3: 29 29 29;
+  --secondary-4: 220 213 201;
+  --contrast-secondary-4: 29 29 29;
+  --secondary-5: 211 203 190;
+  --contrast-secondary-5: 29 29 29;
+  --secondary-6: 199 190 175;
+  --contrast-secondary-6: 29 29 29;
+  --secondary-7: 182 172 155;
+  --contrast-secondary-7: 29 29 29;
+  --secondary-8: 160 150 133;
+  --contrast-secondary-8: 29 29 29;
+  --secondary-9: 138 126 105;
+  --contrast-secondary-9: 255 255 255;
+  --secondary-10: 122 110 90;
+  --contrast-secondary-10: 255 255 255;
+  --secondary-11: 104 93 76;
+  --contrast-secondary-11: 255 255 255;
+  --secondary-12: 44 38 30;
+  --contrast-secondary-12: 255 255 255;
+  --secondary-original: 138 126 105;
+  --contrast-secondary-original: 255 255 255;
+  --neutral-1: 251 248 242;
+  --contrast-neutral-1: 29 29 29;
+  --neutral-2: 245 241 233;
+  --contrast-neutral-2: 29 29 29;
+  --neutral-3: 239 234 224;
+  --contrast-neutral-3: 29 29 29;
+  --neutral-4: 232 226 215;
+  --contrast-neutral-4: 29 29 29;
+  --neutral-5: 224 217 204;
+  --contrast-neutral-5: 29 29 29;
+  --neutral-6: 213 205 191;
+  --contrast-neutral-6: 29 29 29;
+  --neutral-7: 199 190 174;
+  --contrast-neutral-7: 29 29 29;
+  --neutral-8: 181 171 153;
+  --contrast-neutral-8: 29 29 29;
+  --neutral-9: 128 118 100;
+  --contrast-neutral-9: 255 255 255;
+  --neutral-10: 112 102 84;
+  --contrast-neutral-10: 255 255 255;
+  --neutral-11: 94 84 66;
+  --contrast-neutral-11: 255 255 255;
+  --neutral-12: 44 38 30;
+  --contrast-neutral-12: 255 255 255;
+  --neutral-original: 128 118 100;
+  --contrast-neutral-original: 255 255 255;
+  --primary-1: 247 244 238;
+  --contrast-primary-1: 29 29 29;
+  --primary-2: 242 241 238;
+  --contrast-primary-2: 29 29 29;
+  --primary-3: 233 237 243;
+  --contrast-primary-3: 29 29 29;
+  --primary-4: 223 231 241;
+  --contrast-primary-4: 29 29 29;
+  --primary-5: 212 224 238;
+  --contrast-primary-5: 29 29 29;
+  --primary-6: 199 215 234;
+  --contrast-primary-6: 29 29 29;
+  --primary-7: 182 202 227;
+  --contrast-primary-7: 29 29 29;
+  --primary-8: 162 186 217;
+  --contrast-primary-8: 29 29 29;
+  --primary-9: 52 109 219;
+  --contrast-primary-9: 255 255 255;
+  --primary-10: 57 115 225;
+  --contrast-primary-10: 255 255 255;
+  --primary-11: 72 96 134;
+  --contrast-primary-11: 255 255 255;
+  --primary-12: 24 29 38;
+  --contrast-primary-12: 255 255 255;
+  --primary-original: 52 109 219;
+  --contrast-primary-original: 255 255 255;
+  --header-background: 240 236 228;
+  --header-link: 44 38 30;
+}
+
+/* 纸张底纹：极淡纤维噪点 */
+html.light body {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23p)' opacity='0.035'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+/* 侧栏分组标题原本是一整条底色，纸张主题下改成与页底一致，只留一条细线 */
+html.light .page-group-item > div[class*="sticky"] {
+  background-color: rgb(240 236 228) !important;
+}
+html.light .page-group-item > div[class*="sticky"]::after {
+  background: linear-gradient(to bottom, rgb(240 236 228), rgba(240 236 228, 0)) !important;
+}
+
+/* 页头：半透明纸色，滚动时与正文区分 */
+html.light header,
+html.light .site-header {
+  background-color: rgb(240 236 228 / 0.82);
+}
+
+/* 提示框（info）在纸色下用更柔和的米黄，而不是冷灰 */
+html.light .hint[aria-label="Information"],
+html.light [role="note"] {
+  background-color: rgb(246 241 232);
+  border-color: rgb(212 201 182);
+}
